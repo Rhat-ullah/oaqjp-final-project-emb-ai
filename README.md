@@ -1,4 +1,4 @@
-# Emotion Detection
+# Final project
 
 This project detects emotions from text using Watson NLP.
 
