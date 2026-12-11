@@ -1,0 +1,29 @@
+<html>
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <script src="./static/mywebscript.js"></script>
+    <style>
+        .center-heading { text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-body">
+            <h1 class="center-heading">NLP - Emotion Detection</h1>
+            <div style="padding: 25px 25px 15px 25px;">
+                <span>Enter the text to be analyzed</span>
+                <br>
+                <textarea class="form-control" id="textToAnalyze" rows="3"></textarea>
+            </div>
+            <div style="padding: 10px 25px 10px 25px;">
+                <button onclick="RunSentimentAnalysis()" class="btn btn-secondary">Run Sentiment Analysis</button>
+            </div>
+            <div style="padding: 30px 25px 10px 25px;">
+                <h2 class="center-heading">Result</h2>
+                <br>
+                <div style="text-align: center;" id="system_response"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

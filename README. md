@@ -1,0 +1,5 @@
+# Emotion Detection Application
+
+This application detects emotions from text using Watson NLP Library and Flask.
+
+It analyzes the given text and returns scores for anger, disgust, fear, joy, sadness and also shows the dominant emotion.
